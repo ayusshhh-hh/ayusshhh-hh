@@ -1,5 +1,6 @@
 ## Hi there 👋
-
+I'm Ayush, just trying to learn C++
+beginning 13-04-2026
 <!--
 **ayusshhh-hh/ayusshhh-hh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
